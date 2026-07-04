@@ -5,7 +5,6 @@ AI와 함께 아이디어를 실행 가능한 제품으로 만드는 바이브�
 ## 시작하기
 
 ```bash
-cd vibe-coding-portfolio
 npm install
 npm run dev
 ```
